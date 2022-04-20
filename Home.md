@@ -20,8 +20,3 @@ Our wiki where you can find more about how to [get started](https://github.com/j
 [Npx tutorial](https://nodejs.dev/learn/the-npx-nodejs-package-runner)  
 [Hardhat tutorial](https://hardhat.org/tutorial/writing-and-compiling-contracts.html)  
 [Typescript tutorials and getting started](https://www.typescripttutorial.net/)  
-
-
-
-
-#### This project and its repository uses the GNU General Public License v3.0 
