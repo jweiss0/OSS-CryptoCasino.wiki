@@ -1,0 +1,1 @@
+This project and its repository uses the GNU General Public License v3.0 
