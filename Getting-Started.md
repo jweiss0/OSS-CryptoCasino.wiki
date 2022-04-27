@@ -8,11 +8,11 @@ A few packages and libraries need to be installed to get this project up and run
 Download the chrome extension to create and manage your crypto wallet [here](https://chrome.google.com/webstore/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en)
 
 ## Get the project running
-1. **Clone the repository ** 
+1. **Clone the repository** 
     `git clone https://github.com/jweiss0/OSS-CryptoCasino.git`
 2. **Open a command prompt**  
     navigate to your newly downloaded repository and use `cd`
-3. **Get the backend running  **
+3. **Get the backend running**
     Make sure you are at the root of the project  
     `npm install`
 4. **Run the following commands**  
